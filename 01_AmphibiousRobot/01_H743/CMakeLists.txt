@@ -1,0 +1,17 @@
+cmake_minimum_required(VERSION 3.22)
+if(NOT DEFINED CMAKE_TOOLCHAIN_FILE)
+    set(CMAKE_TOOLCHAIN_FILE "${CMAKE_CURRENT_LIST_DIR}/cmake/gcc-arm-none-eabi.cmake")
+endif()
+project(PortfolioH7 LANGUAGES C ASM)
+
+set(CMAKE_C_STANDARD 11)
+set(CMAKE_C_STANDARD_REQUIRED ON)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+if(NOT CMAKE_BUILD_TYPE)
+    set(CMAKE_BUILD_TYPE Release)
+endif()
+
+add_executable(${PROJECT_NAME})
+add_subdirectory(cmake/stm32cubemx)
+target_link_libraries(${PROJECT_NAME} stm32cubemx)
+include(modules.cmake)

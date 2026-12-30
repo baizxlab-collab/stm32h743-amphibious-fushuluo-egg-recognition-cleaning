@@ -1,0 +1,6 @@
+/* Copy to local_config.h. Do not distribute personal credentials. */
+#define NET_SSID ""
+#define NET_PASSWORD ""
+#define SERVER_URL "https://station.example.invalid/v1/exchange"
+#define DEVICE_TOKEN ""
+#define ROOT_CA ""

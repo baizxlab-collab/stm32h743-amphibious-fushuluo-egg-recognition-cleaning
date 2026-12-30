@@ -1,0 +1,6 @@
+/* Private APN development gateway only. Copy as lab_config.h locally.
+ * Replace the TEST-NET address, APN and one-purpose upload key. */
+#define LAB_IPV4 "192.0.2.10"
+#define LAB_PORT 8787
+#define LAB_APN ""
+#define LAB_IMAGE_TOKEN ""
